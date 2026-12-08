@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff, #fce7f3);
+}
+#con {
+    width: 380px;
+    min-height: 250px;
+    padding: 35px 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 90px 60px;
+    grid-template-areas:
+        "sub counter add"
+        ". reset .";
+
+    align-items: center;
+    justify-items: center;
+
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+
+    box-shadow: 0 15px 45px rgba(70, 50, 120, 0.15);
+
+    border: 1px solid white;
+}
+#counter {
+    grid-area: counter;
+
+    font-size: 55px;
+    font-weight: 700;
+    color: #3730a3;
+}
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+#sub {
+    grid-area: sub;
+    background: #fee2e2;
+    color: #dc2626;
+}
+#sub:hover {
+    background: #ef4444;
+    color: white;
+    transform: translateY(-3px);
+}
+#add {
+    grid-area: add;
+    background: #dcfce7;
+    color: #16a34a;
+}
+#add:hover {
+    background: #22c55e;
+    color: white;
+    transform: translateY(-3px);
+}
+#rbtn {
+    grid-area: reset;
+
+    width: 130px;
+    background: #4f46e5;
+    color: white;
+
+    font-size: 16px;
+}
+#rbtn:hover {
+    background: #3730a3;
+    transform: translateY(-3px);
+}
+button:active {
+    transform: scale(0.94);
+}
+@media (max-width: 420px) {
+    #con {
+        width: 90%;
+        padding: 25px 15px;
+    }
+    #counter {
+        font-size: 42px;
+    }
+    button {
+        padding: 10px 14px;
+    }
+}
