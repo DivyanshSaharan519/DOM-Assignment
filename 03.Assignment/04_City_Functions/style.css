@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 35px 18px; font-family: Arial, sans-serif; background: #f3f5f9; color: #222a3a; }
+main { max-width: 720px; margin: 0 auto; padding: 28px; background: white; border-radius: 14px; box-shadow: 0 8px 28px #1c2b4612; }
+h1 { margin-top: 0; color: #3f51a5; }
+p { line-height: 1.5; }
+input, textarea, select { display: block; width: 100%; max-width: 420px; padding: 11px; margin: 10px 0; border: 1px solid #cbd1dd; border-radius: 7px; font: inherit; }
+textarea { min-height: 90px; }
+button { margin: 5px 5px 5px 0; padding: 10px 14px; border: 0; border-radius: 7px; background: #4e5ec7; color: white; cursor: pointer; font: inherit; }
+button:hover { filter: brightness(.92); }
+li { margin: 9px 0; }
+.learned { color: #13834a; font-weight: bold; }
+.not-learned { color: #858b98; }
+body.dark { background: #171923; color: #f1f3fa; }
+body.blue { background: #e4f2ff; color: #183451; }
